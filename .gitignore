@@ -1,0 +1,9 @@
+# Compiled programs
+client
+server
+
+# Object files
+*.o
+
+# output file
+*.txt
